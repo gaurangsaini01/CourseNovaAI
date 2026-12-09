@@ -9,7 +9,7 @@ const passwordUpdated = require("../mail/templates/passwordUpdate");
 
 //send OTP
 async function sendOTP(req, res) {
-  try {
+  try { 
     //fetch email from req body
     const { email } = req.body;
     //check if user exist or not
